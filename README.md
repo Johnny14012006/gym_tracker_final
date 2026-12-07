@@ -1,29 +1,31 @@
 # Gym Tracker
 
-Aplicatie desktop pentru evidenta antrenamentelor de sala. Python + Kivy + SQLite.
+*[Română](README.ro.md)*
 
-## Ce face
+Desktop application for tracking gym workouts, built with Python, Kivy, and SQLite.
 
-- Autentificare cu cont (inregistrare + login)
-- Adaugare exercitii cu greutate si numar de repetari
-- Istoric pe luni/saptamani/zile
-- Editare si stergere exercitii
-- Grafic de progres pe fiecare exercitiu (ultimele 30 inregistrari)
-- Date salvate local in SQLite
+## Features
 
-## Tech
+- User account authentication (registration and login)
+- Log exercises with weight and repetitions
+- Workout history grouped by month, week, and day
+- Edit and delete logged exercises
+- Per-exercise progress chart (last 30 entries)
+- Local persistence in SQLite
+
+## Tech Stack
 
 - GUI: Kivy
-- DB: SQLite
-- Python 3.12+
+- Database: SQLite
+- Language: Python 3.12+
 
-## Structura
+## Project Structure
 
 ```
 gym_tracker/
-  main.py               # entry point + ScreenManager
+  main.py               # Entry point + ScreenManager
   database/
-    db_manager.py       # CRUD pe SQLite
+    db_manager.py       # SQLite CRUD operations
   screens/
     login_screen.py
     register_screen.py
@@ -32,20 +34,20 @@ gym_tracker/
     progress_screen.py
 ```
 
-## Rulare
+## Running
 
-```
+```bash
 pip install -r requirements.txt
 python main.py
 ```
 
-## Schema DB
+## Database Schema
 
-- **users** - id, username, password
-- **exercises** - id, user_id, workout_name, name, weight, reps, date
+- **users** — `id`, `username`, `password`
+- **exercises** — `id`, `user_id`, `workout_name`, `name`, `weight`, `reps`, `date`
 
 ## Screenshots
 
 ![Overview](screenshots/overview.png)
 
-De la stanga: login, adaugare antrenament, lista exercitii, grafic progres.
+From left to right: login, log workout, exercise list, progress chart.
